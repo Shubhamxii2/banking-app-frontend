@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Shu Bank - Full Stack Project</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .hero-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-blue-600 rounded-xl flex items-center justify-center text-white font-bold text-2xl">S</div>
+                <h1 class="text-2xl font-bold text-gray-800">Shu Bank</h1>
+            </div>
+            <div class="space-x-8 text-gray-700">
+                <a href="#" class="hover:text-blue-600 transition">Home</a>
+                <a href="#" class="hover:text-blue-600 transition">Features</a>
+                <a href="#" class="text-blue-600 font-semibold">About Project</a>
+                <a href="#" class="hover:text-blue-600 transition">API Docs</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="hero-bg text-white py-24">
+        <div class="max-w-5xl mx-auto px-6 text-center">
+            <h1 class="text-5xl font-bold mb-4">Shu Bank</h1>
+            <p class="text-2xl opacity-90">A Full-Stack Banking Application</p>
+            <p class="mt-6 max-w-2xl mx-auto text-lg opacity-80">
+                Built with <span class="font-semibold">React</span> • <span class="font-semibold">Spring Boot</span> • <span class="font-semibold">MySQL</span>
+            </p>
+        </div>
+    </div>
+
+    <div class="max-w-5xl mx-auto px-6 py-16">
+        <div class="grid md:grid-cols-2 gap-12">
+            <!-- Left Side -->
+            <div>
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">About This Project</h2>
+                <p class="text-gray-600 leading-relaxed text-lg">
+                    Shu Bank is a complete full-stack banking system developed as a medium-to-large scale project 
+                    for learning and showcasing modern development practices.
+                </p>
+                
+                <div class="mt-10 space-y-8">
+                    <div class="flex gap-6">
+                        <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-2xl flex items-center justify-center text-2xl">🔐</div>
+                        <div>
+                            <h3 class="font-semibold text-xl">Secure Backend</h3>
+                            <p class="text-gray-600">Spring Boot 3 + Spring Data JPA + Hibernate with proper transaction management</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex gap-6">
+                        <div class="w-12 h-12 bg-green-100 text-green-600 rounded-2xl flex items-center justify-center text-2xl">📊</div>
+                        <div>
+                            <h3 class="font-semibold text-xl">Modern Frontend</h3>
+                            <p class="text-gray-600 mt-2">Component-based architecture with Tailwind CSS for beautiful UI</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex gap-6">
+                        <div class="w-12 h-12 bg-purple-100 text-purple-600 rounded-2xl flex items-center justify-center text-2xl">💾</div>
+                        <div>
+                            <h3 class="font-semibold text-xl">Robust Database</h3>
+                            <p class="text-gray-600">MySQL with proper entity relationships and indexing</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side -->
+            <div class="bg-white p-8 rounded-3xl shadow-xl">
+                <h3 class="text-2xl font-semibold mb-6 text-gray-800">Current Implemented Features</h3>
+                <div class="grid grid-cols-1 gap-4 text-gray-700">
+                    <div class="flex items-center gap-3"><span class="text-green-500">✔</span> Account Creation & Management</div>
+                    <div class="flex items-center gap-3"><span class="text-green-500">✔</span> Deposit, Withdraw & Transfer</div>
+                    <div class="flex items-center gap-3"><span class="text-green-500">✔</span> Transaction History & Mini Statement</div>
+                    <div class="flex items-center gap-3"><span class="text-green-500">✔</span> Full Statement with PDF Export</div>
+                    <div class="flex items-center gap-3"><span class="text-green-500">✔</span> Fixed Deposit (FD) Creation</div>
+                    <div class="flex items-center gap-3"><span class="text-green-500">✔</span> RESTful APIs with proper validation</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-20 text-center">
+            <h2 class="text-3xl font-bold mb-4">Tech Stack</h2>
+            <div class="flex flex-wrap justify-center gap-8 text-lg">
+                <div class="bg-white px-6 py-3 rounded-2xl shadow">React (Frontend)</div>
+                <div class="bg-white px-6 py-3 rounded-2xl shadow">Spring Boot (Backend)</div>
+                <div class="bg-white px-6 py-3 rounded-2xl shadow">MySQL (Database)</div>
+                <div class="bg-white px-6 py-3 rounded-2xl shadow">JPA + Hibernate</div>
+                <div class="bg-white px-6 py-3 rounded-2xl shadow">iText PDF Generation</div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-gray-900 text-white py-12 text-center">
+        <p class="text-lg">Made with ❤️ by Shu Baby &amp; Molly</p>
+        <p class="mt-2 text-sm opacity-70">A Full-Stack Banking Application for learning modern development</p>
+    </footer>
+
+</body>
+</html> 
+<!-- src/
+├── components/          ← Reusable small pieces
+│   ├── layout/
+│   │   ├── Navbar.jsx
+│   │   ├── Sidebar.jsx
+│   │   ├── Footer.jsx
+│   │   └── Header.jsx
+│   ├── common/
+│   │   ├── Button.jsx
+│   │   ├── Card.jsx
+│   │   ├── Modal.jsx 
+│   │   └── LoadingSpinner.jsx
+│   ├── dashboard/
+│   │   ├── AccountOverview.jsx
+│   │   ├── QuickActions.jsx
+│   │   └── BalanceCard.jsx
+│   ├── accounts/
+│   │   ├── AccountList.jsx
+│   │   ├── CreateAccountForm.jsx
+│   │   └── AccountCard.jsx
+│   ├── transactions/
+│   │   ├── TransactionList.jsx
+│   │   ├── MiniStatement.jsx
+│   │   └── FullStatement.jsx
+│   ├── fd/
+│   │   ├── FixedDepositForm.jsx
+│   │   ├── FDList.jsx
+│   │   └── FDCard.jsx
+│   └── ui/
+│       └── Toast.jsx
+│
+├── pages/               ← Main Pages
+│   ├── Dashboard.jsx
+│   ├── Accounts.jsx
+│   ├── Transactions.jsx
+│   ├── FixedDeposits.jsx
+│   ├── Statements.jsx
+│   └── Profile.jsx // Pending
+│
+├── App.jsx
+├── main.jsx
+└── index.css
+ -->
